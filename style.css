@@ -1,0 +1,381 @@
+/* General Styles */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #bed8e3;
+}
+
+
+/* Header */
+
+header {
+    background-color: #1e3a5f;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+
+/* Navigation */
+
+nav {
+  display: flex;
+  justify-content:space-evenly;
+  align-items:center;
+  margin:15px 0;
+  padding:12px;
+  margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+
+nav a:hover {
+    text-decoration:none;
+    background-color: #2f5d8a;
+}
+
+/* Image */
+img {
+    max-width: 100%;
+    height: 100%;
+    display: block;
+    margin: 20px auto, 0;
+    padding: 10px;
+    border-radius: 15px;
+    border:0 solid;
+}
+
+#about {
+    background-color: white;
+    padding: 50px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    object-fit: cover;
+    display: block;
+}
+
+/* ABOUT ME*/
+#about {
+    padding-top: 40px;
+    padding-bottom: 20px;
+}
+
+#about p {
+    max-width:700px;
+    margin: 0 auto 20px;
+    border-radius: 5px;
+    overflow:hidden;
+}
+
+/* picture */
+.about-image img {
+    width: 100%;
+    height: 100%;
+}
+
+#skills {
+    padding-top: 5px;
+}
+
+#projects {
+    padding-top: 5px;
+}
+
+#contact me {
+    padding-top: 0px;
+}
+
+
+/* Sections */
+
+section {
+    padding: 10px 20px;
+    max-width: 1000px;
+    margin: 10px auto;
+}
+
+
+/* Headings */
+
+h2 {
+    color: #1e3a5f;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+/* Hero Section */
+
+#home {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+#home h2 {
+    font-size: 40px;
+}
+
+#home p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+
+/* Hero Button */
+
+#home a {
+    display: inline-block;
+    background-color: #1e3a5f;
+    color: white;
+    padding: 20px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+#home a:hover {
+    background-color: #2f5d8a
+}
+
+/* Skills */
+
+#skills ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+#skills li {
+    background-color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Projects */
+
+#projects {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+#projects article {
+    background-color: white;
+    padding: 40px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.project-card {
+    background-color: white;
+    padding: 22px 24px;
+    margin: 12px auto;
+    max-width: 800px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+
+/* Project */
+
+#h3 {
+    margin: 0 0 8px 0;
+    font-size: 20px;
+}
+
+
+/* Project Description */
+
+.project-card p {
+    margin: 0;
+    font-size: 16px;
+}
+
+
+/* Contact Form */
+
+form {
+    max-width: 600px;
+    margin: auto;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+
+/* Submit Button */
+
+button {
+    background-color: #1e3a5f;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2f5d8a;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #1e3a5f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* =================================
+   DAY 4 - RESPONSIVE DESIGN
+   ================================= */
+
+/* Tablet and Mobile */
+@media (max-width: 768px) {
+
+    /* Header */
+    header {
+        padding: 15px;
+    }
+
+    /* Navigation */
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    /* Hero Section */
+    #home {
+        padding: 70px 15px;
+    }
+
+    #home h2 {
+        font-size: 30px;
+    }
+
+    #home p {
+        font-size: 18px;
+    }
+
+    /* Other Sections */
+    section {
+        padding: 40px 15px;
+    }
+
+    /* Skills */
+    #skills ul {
+        gap: 10px;
+    }
+
+    #skills li {
+        padding: 12px 18px;
+    }
+
+    /* Projects */
+    #projects article {
+        margin: 15px 5px;
+    }
+
+    /* Contact Form */
+    form {
+        width: 100%;
+    }
+
+    /* Footer */
+    footer {
+        padding: 15px;
+    }
+
+    @media (max-width: 768px) {
+
+    }
+    #menu-button {
+        display: block;
+        margin: 10px auto;
+    }
+
+    #nav-menu {
+        display: none;
+    }
+
+    #nav-menu.show {
+        display: block;
+    }
+}
+
+
+/* Small Mobile Phones */
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    #home h2 {
+        font-size: 26px;
+    }
+
+    #home p {
+        font-size: 16px;
+    }
+
+    section {
+        padding: 35px 12px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    #skills li {
+        width: 100%;
+        text-align: center;
+    }
+
+    #projects article {
+        padding: 15px;
+    }
+
+    #home a {
+        padding: 10px 20px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    /*Mobile Menu Button*/
+    #menu-button{
+        display: none;
+        background-color: transparent;
+        color: white;
+        border: none;
+        font-size: 28px;
+        cursor: pointer;
+    }
+}
+
